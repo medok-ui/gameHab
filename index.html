@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Medok Jesus" />
+    <meta
+      name="description"
+      content="GameHab - плотформа для поиска ауктуальных игр"
+    />
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>GameHab - Плотформа для поиска ауктуальных бесплатных игр</title>
+  </head>
+  <body>
+    <header id="header" class="header">
+      <div class="container header__container">
+        <a class="header__title" href="/">Game<span>Hab</span></a>
+        <search class="header__search-container">
+          <input
+            id="searchInput"
+            aria-label="Поиск игр"
+            class="header__input-search"
+            type="text"
+            placeholder="Поиск игр..."
+          />
+        </search>
+        <div class="header__actions">
+          <button
+            class="header__btn header__btn-theme"
+            aria-label="Переключить тему на светлую"
+            id="btnTheme"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12 4V2M12 20V22M6.41421 6.41421L5 5M17.728 17.728L19.1422 19.1422M4 12H2M20 12H22M17.7285 6.41421L19.1427 5M6.4147 17.728L5.00049 19.1422M12 17C9.23858 17 7 14.7614 7 12C7 9.23858 9.23858 7 12 7C14.7614 7 17 9.23858 17 12C17 14.7614 14.7614 17 12 17Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <a
+            aria-label="github автора проекта"
+            href="https://github.com/medok-ui"
+            target="_blank"
+            class="header__btn header_link"
+          >
+            <svg
+              width="48"
+              height="48"
+              viewBox="0 0 48 48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g clip-path="url(#clip0_910_44)">
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M24.0199 0C10.7375 0 0 10.8167 0 24.1983C0 34.895 6.87988 43.9495 16.4241 47.1542C17.6174 47.3951 18.0545 46.6335 18.0545 45.9929C18.0545 45.4319 18.0151 43.509 18.0151 41.5055C11.3334 42.948 9.94198 38.6209 9.94198 38.6209C8.86818 35.8164 7.27715 35.0956 7.27715 35.0956C5.09022 33.6132 7.43645 33.6132 7.43645 33.6132C9.86233 33.7735 11.1353 36.0971 11.1353 36.0971C13.2824 39.7827 16.7422 38.7413 18.1341 38.1002C18.3328 36.5377 18.9695 35.456 19.6455 34.8552C14.3163 34.2942 8.70937 32.211 8.70937 22.9161C8.70937 20.2719 9.66321 18.1086 11.1746 16.4261C10.9361 15.8253 10.1008 13.3409 11.4135 10.0157C11.4135 10.0157 13.4417 9.3746 18.0146 12.4996C19.9725 11.9699 21.9916 11.7005 24.0199 11.6982C26.048 11.6982 28.1154 11.979 30.0246 12.4996C34.5981 9.3746 36.6262 10.0157 36.6262 10.0157C37.9389 13.3409 37.1031 15.8253 36.8646 16.4261C38.4158 18.1086 39.3303 20.2719 39.3303 22.9161C39.3303 32.211 33.7234 34.2539 28.3544 34.8552C29.2296 35.6163 29.9848 37.0583 29.9848 39.3421C29.9848 42.5871 29.9454 45.1915 29.9454 45.9924C29.9454 46.6335 30.383 47.3951 31.5758 47.1547C41.12 43.9491 47.9999 34.895 47.9999 24.1983C48.0392 10.8167 37.2624 0 24.0199 0Z"
+                  fill="currentColor"
+                />
+              </g>
+              <defs>
+                <clipPath id="clip0_910_44">
+                  <rect width="48" height="48" fill="white" />
+                </clipPath>
+              </defs>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="games" aria-label="Список игр">
+        <div class="container container__games">
+          <ul id="cardList" class="card-list">
+            <!-- <li class="card-item">
+              <a class="card-link" href="./detail-game.html">
+                <article class="card-game" aria-label="Игра: Elden Ring">
+                  <div class="card-game__poster">
+                    <img
+                      src="https://static.wikia.nocookie.net/eldenringgame/images/9/91/%D0%9E%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0_%D0%B8%D0%B3%D1%80%D1%8B.jpg/revision/latest?cb=20220307201248&path-prefix=ru"
+                      alt=""
+                    />
+                  </div>
+                  <div class="card-game__info">
+                    <div class="card-game__info-top">
+                      <h3 class="card-game__title">Elden Ring</h3>
+                      <span
+                        class="card-game__date-release"
+                        aria-label="Дата выхода: 22 фев 2022"
+                        >22 фев 2022</span
+                      >
+                    </div>
+                    <span class="card-game__rating" aria-label="Рейтинг: 96"
+                      >96</span
+                    >
+                  </div>
+                </article>
+              </a>
+            </li> -->
+          </ul>
+        </div>
+      </section>
+    </main>
+    <button aria-label="Вернуться к началу страницы" id="scrollTopBtn">
+      ↑
+    </button>
+    <script type="importmap">
+      {
+        "imports": {
+          "rxjs": "https://esm.sh/rxjs@7"
+        }
+      }
+    </script>
+    <script src="./js/Main.js" defer type="module"></script>
+    <script src="./js/Search-film.js" type="module"></script>
+  </body>
+</html>

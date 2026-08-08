@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Medok Jesus" />
+    <meta
+      name="description"
+      content="Страница об игре: название, постер, описание, теги, рейтинг и цена."
+    />
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico" />
+
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>GameHub — Информация об игре</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <a class="header__title" href="/">Game<span>Hab</span></a>
+
+        <div class="header__actions">
+          <button
+            class="header__btn header__btn-theme"
+            aria-label="Переключить тему на светлую"
+            id="btnTheme"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12 4V2M12 20V22M6.41421 6.41421L5 5M17.728 17.728L19.1422 19.1422M4 12H2M20 12H22M17.7285 6.41421L19.1427 5M6.4147 17.728L5.00049 19.1422M12 17C9.23858 17 7 14.7614 7 12C7 9.23858 9.23858 7 12 7C14.7614 7 17 9.23858 17 12C17 14.7614 14.7614 17 12 17Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <a
+            aria-label="github автора проекта"
+            href="https://github.com/medok-ui"
+            target="_blank"
+            class="header__btn header_link"
+          >
+            <svg
+              width="48"
+              height="48"
+              viewBox="0 0 48 48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g clip-path="url(#clip0_910_44)">
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M24.0199 0C10.7375 0 0 10.8167 0 24.1983C0 34.895 6.87988 43.9495 16.4241 47.1542C17.6174 47.3951 18.0545 46.6335 18.0545 45.9929C18.0545 45.4319 18.0151 43.509 18.0151 41.5055C11.3334 42.948 9.94198 38.6209 9.94198 38.6209C8.86818 35.8164 7.27715 35.0956 7.27715 35.0956C5.09022 33.6132 7.43645 33.6132 7.43645 33.6132C9.86233 33.7735 11.1353 36.0971 11.1353 36.0971C13.2824 39.7827 16.7422 38.7413 18.1341 38.1002C18.3328 36.5377 18.9695 35.456 19.6455 34.8552C14.3163 34.2942 8.70937 32.211 8.70937 22.9161C8.70937 20.2719 9.66321 18.1086 11.1746 16.4261C10.9361 15.8253 10.1008 13.3409 11.4135 10.0157C11.4135 10.0157 13.4417 9.3746 18.0146 12.4996C19.9725 11.9699 21.9916 11.7005 24.0199 11.6982C26.048 11.6982 28.1154 11.979 30.0246 12.4996C34.5981 9.3746 36.6262 10.0157 36.6262 10.0157C37.9389 13.3409 37.1031 15.8253 36.8646 16.4261C38.4158 18.1086 39.3303 20.2719 39.3303 22.9161C39.3303 32.211 33.7234 34.2539 28.3544 34.8552C29.2296 35.6163 29.9848 37.0583 29.9848 39.3421C29.9848 42.5871 29.9454 45.1915 29.9454 45.9924C29.9454 46.6335 30.383 47.3951 31.5758 47.1547C41.12 43.9491 47.9999 34.895 47.9999 24.1983C48.0392 10.8167 37.2624 0 24.0199 0Z"
+                  fill="currentColor"
+                />
+              </g>
+              <defs>
+                <clipPath id="clip0_910_44">
+                  <rect width="48" height="48" fill="white" />
+                </clipPath>
+              </defs>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <div class="go-back">
+        <div class="container container__go-back">
+          <a
+            href="./index.html"
+            class="go-back__link"
+            aria-label="Вернуться к списку игр"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M17 12H7M11 8L7 12L11 16"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+
+            <span>Назад к списку игр</span>
+          </a>
+        </div>
+      </div>
+      <section id="aboutGame" class="about-game">
+        <!-- <div class="container container__about-game">
+          <div class="about-game__poster" aria-label="Постер игры: Elden Ring">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbZBx8PtmpqS2a6iZVopDyufUXDsKKmV-4gDIZ6hYcQJTi0zfgkqm-1ak&s=10"
+              alt="Постер игры: Elden Ring"
+            />
+          </div>
+          <div class="about-game__info">
+            <div class="about-game__info-top">
+              <h2
+                class="about-game__title"
+                aria-label="Название игры: Elden Ring"
+              >
+                Elden Ring
+              </h2>
+              <span class="about-game__status" aria-label="Статус: LIVE">
+                LIVE
+              </span>
+            </div>
+
+            <div class="about-game__tags">
+              <ul class="tags-list">
+                <li class="tags-list__item" aria-label="Жанр: Shooter">
+                  <span class="game-tag">Shooter</span>
+                </li>
+                <li class="tags-list__item" aria-label="Платформа: Windows">
+                  <span class="game-tag">Windows</span>
+                </li>
+              </ul>
+              <div
+                class="about-game__rating"
+                aria-label="Разработчик: Blizzard Entertainment"
+              >
+                Blizzard Entertainment
+              </div>
+            </div>
+
+            <p class="about-game__description">
+              Elden Ring is an action role-playing game developed by
+              FromSoftware and published by Bandai Namco Entertainment. It was
+              released for PlayStation 4, Xbox One, and Microsoft Windows in
+              February 2022.
+            </p>
+          </div>
+          <div class="about-game__info-bottom">
+            <ul class="about-game__info-list">
+              <li class="about-game__info-item">
+                <label class="about-game__info-label">Издатель</label>
+                <span class="about-game__info-value">Activision Blizzard</span>
+              </li>
+              <li class="about-game__info-item">
+                <label class="about-game__info-label">Дата выхода</label>
+                <span class="about-game__info-value">2022-10-04</span>
+              </li>
+              <li class="about-game__info-item">
+                <label class="about-game__info-label">ID игры</label>
+                <span class="about-game__info-value">540</span>
+              </li>
+            </ul>
+          </div>
+          <div class="about-game__system-requirements">
+            <button class="system-requirements__header">
+              <svg
+                width="16"
+                height="9"
+                viewBox="0 0 16 9"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M15 1L8 8L1 1"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Минимальные системные требования
+            </button>
+            <ul class="system-requirements__list">
+              <li class="system-requirements__item">
+                <span class="system-requirements__item-label">OC</span>
+                <span class="system-requirements__item-value"
+                  >Windows 10 64-bit</span
+                >
+              </li>
+              <li class="system-requirements__item">
+                <span class="system-requirements__item-label">OC</span>
+                <span class="system-requirements__item-value"
+                  >Windows 10 64-bit</span
+                >
+              </li>
+              <li class="system-requirements__item">
+                <span class="system-requirements__item-label">OC</span>
+                <span class="system-requirements__item-value"
+                  >Windows 10 64-bit</span
+                >
+              </li>
+              <li class="system-requirements__item">
+                <span class="system-requirements__item-label">OC</span>
+                <span class="system-requirements__item-value"
+                  >Windows 10 64-bit</span
+                >
+              </li>
+              <li class="system-requirements__item">
+                <span class="system-requirements__item-label">OC</span>
+                <span class="system-requirements__item-value"
+                  >Windows 10 64-bit</span
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="about-game__screenshots">
+            <h2 class="about-game__screenshots-title">Скриншоты</h2>
+            <ul class="about-game__screenshots-list">
+              <li class="about-game__screenshots-item">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ23ORwaMdX2TfiXRwnNYD85mkUmNWQn6bCfP7pd_ak0Vl0ThK5zTUjolk&s=10"
+                  alt=""
+                />
+              </li>
+              <li class="about-game__screenshots-item">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ23ORwaMdX2TfiXRwnNYD85mkUmNWQn6bCfP7pd_ak0Vl0ThK5zTUjolk&s=10"
+                  alt=""
+                />
+              </li>
+              <li class="about-game__screenshots-item">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ23ORwaMdX2TfiXRwnNYD85mkUmNWQn6bCfP7pd_ak0Vl0ThK5zTUjolk&s=10"
+                  alt=""
+                />
+              </li>
+            </ul>
+          </div>
+        </div> -->
+      </section>
+    </main>
+
+    <script src="./js/Detail-game.js" defer type="module"></script>
+  </body>
+</html>
