@@ -1,6 +1,6 @@
 import { debounceTime, fromEvent, map, switchMap } from "rxjs";
 
-export class SearchFilm {
+export class SearchGame {
   allGame = [];
   searchSubscription = null;
   // switchMap - при появлении новых данных ОТМЕНЯЕТ старый незавершенный запрос
@@ -50,8 +50,6 @@ export class SearchFilm {
   filteredFilm(inputValue) {
     const games = this.allGame;
     const searchQuery = inputValue.toLowerCase().trim();
-    // console.log(...films);
-    console.log(inputValue);
 
     const filterGame = games.filter((game) =>
       game.title.toLowerCase().includes(searchQuery),
@@ -72,7 +70,6 @@ export class SearchFilm {
       this.allGame.push(...result);
 
       return this.filteredFilm(inputValue);
-      //   return response;
     } catch (err) {
       console.error("Произошла ошибка при загрузке фильмов:", err);
     }
@@ -109,4 +106,4 @@ export class SearchFilm {
   }
 }
 
-const searchFilm = new SearchFilm();
+const searchGame = new SearchGame();
