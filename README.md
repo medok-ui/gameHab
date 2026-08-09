@@ -93,10 +93,4 @@ npx serve .
 
 ---
 
-## 👤 Автор
-
-**Medok Jesus** — [GitHub](https://github.com/medok-ui)
-
----
-
 <p align="center">Сделано с ❤️ и RxJS</p>
